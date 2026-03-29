@@ -1,0 +1,84 @@
+.card {
+    border: 1px solid;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    transition: transform 0.3s ease-in-out;
+   
+}
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  
+}
+.card img  {
+    width: 100%;
+}
+h1 {
+background: turquoise;
+}
+.rpg-stats {
+    background: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+.progress-bar {
+    background: #444;
+    height: 20px;
+    width: 100%;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.fill {
+    height: 100%;
+}
+
+.creative {
+    width: 80%;
+    background: orange;
+    animation: fillUp 1s ease-out;
+    animation-delay: 0.5s;
+    animation-fill-mode: backwards;
+    
+}
+.logic {
+    width: 70%;
+    background: green;
+        animation: fillUp 1s ease-out;
+    animation-delay: 0.5s;
+    animation-fill-mode: backwards;
+}
+@keyframes fillUp {
+  0% { 
+    width: 0%; 
+  }
+}
+h2:hover {
+    color: red;
+}
+.card:hover {
+     transform: scale(1.02);
+}
+@keyframes image {
+    0% {
+        transform: translateY(0px);
+        
+    }
+    50% {
+         transform: translateY(-15px);
+    }
+    100% {
+         transform: translateY(0px);
+    }
+}
+.hi { 
+    animation: image 4s infinite;
+}
+body {
+    text-align: center;
+}

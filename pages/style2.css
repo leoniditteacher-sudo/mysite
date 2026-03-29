@@ -1,0 +1,18 @@
+.title {
+    color: blueviolet;
+}
+.eva {
+    color: #000;
+}
+.title-eva {
+    color: orange;
+}
+#text {
+    color: aqua;
+}
+ul li {
+    color: purple;
+}
+div span {
+    color: rgb(67, 28, 173);
+}
